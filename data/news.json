@@ -1,5 +1,260 @@
 [
  {
+  "week": "2026-W48",
+  "date": "2026-11-23",
+  "releases": [
+   {
+    "name": "redis-py",
+    "repo": "redis/redis-py",
+    "url": "https://github.com/redis/redis-py",
+    "version": "8.2.0",
+    "date": "2026-11-23",
+    "description": "Redis Python Client (which includes aioreadis now)"
+   },
+   {
+    "name": "Crawlee",
+    "repo": "apify/crawlee-python",
+    "url": "https://github.com/apify/crawlee-python",
+    "version": "1.11.3",
+    "date": "2026-11-23",
+    "description": "Web scraping and automation library for crawlers, extracts data with proxy rotation"
+   },
+   {
+    "name": "aiohomematic",
+    "repo": "SukramJ/aiohomematic",
+    "url": "https://github.com/SukramJ/aiohomematic",
+    "version": "2026.11.8",
+    "date": "2026-11-23",
+    "description": "Interface for asyncio interaction with HomeMatic devices"
+   },
+   {
+    "name": "aioauth-client",
+    "repo": "klen/aioauth-client",
+    "url": "https://github.com/klen/aioauth-client",
+    "version": "1.0.0",
+    "date": "2026-11-23",
+    "description": "OAuth client library for aiohttp"
+   },
+   {
+    "name": "aioice",
+    "repo": "aiortc/aioice",
+    "url": "https://github.com/aiortc/aioice",
+    "version": "0.14.0",
+    "date": "2026-11-23",
+    "description": "Asyncio implementation of Interactive Connectivity Establishment"
+   },
+   {
+    "name": "aiounifi",
+    "repo": "Kane610/aiounifi",
+    "url": "https://github.com/Kane610/aiounifi",
+    "version": "102",
+    "date": "2026-11-23",
+    "description": "Library for communicating with Ubiquiti UniFi controllers"
+   },
+   {
+    "name": "aioamazondevices",
+    "repo": "chemelli74/aioamazondevices",
+    "url": "https://github.com/chemelli74/aioamazondevices",
+    "version": "18.0.1",
+    "date": "2026-11-23",
+    "description": "Async library for controlling Amazon smart home devices"
+   },
+   {
+    "name": "aiogram",
+    "repo": "aiogram/aiogram",
+    "url": "https://github.com/aiogram/aiogram",
+    "version": "3.34.0",
+    "date": "2026-11-22",
+    "description": "Modern asynchronous framework for Telegram Bot API"
+   },
+   {
+    "name": "aioquic",
+    "repo": "aiortc/aioquic",
+    "url": "https://github.com/aiortc/aioquic",
+    "version": "1.9.1",
+    "date": "2026-11-22",
+    "description": "QUIC and HTTP/3 protocol implementation in Python"
+   },
+   {
+    "name": "aiohttp-devtools",
+    "repo": "aio-libs/aiohttp-devtools",
+    "url": "https://github.com/aio-libs/aiohttp-devtools",
+    "version": "1.2.0",
+    "date": "2026-11-22",
+    "description": "Development tools for aiohttp applications"
+   },
+   {
+    "name": "aioshelly",
+    "repo": "home-assistant-libs/aioshelly",
+    "url": "https://github.com/home-assistant-libs/aioshelly",
+    "version": "14.5.0",
+    "date": "2026-11-22",
+    "description": "Control Shelly smart home devices via asyncio"
+   },
+   {
+    "name": "aiotractive",
+    "repo": "zhulik/aiotractive",
+    "url": "https://github.com/zhulik/aiotractive",
+    "version": "2.1.1",
+    "date": "2026-11-22",
+    "description": "Async client for Tractive REST API"
+   },
+   {
+    "name": "faststream",
+    "repo": "ag2ai/faststream",
+    "url": "https://github.com/ag2ai/faststream",
+    "version": "0.7.9",
+    "date": "2026-11-21",
+    "description": "Async client for Kafka, RabbitMQ, NATS, Redis and MQTT with AsyncAPI docs"
+   },
+   {
+    "name": "aiotieba",
+    "repo": "lumina37/aiotieba",
+    "url": "https://github.com/lumina37/aiotieba",
+    "version": "4.9.0",
+    "date": "2026-11-21",
+    "description": "Async client library for Baidu Tieba community platform"
+   },
+   {
+    "name": "aiowebostv",
+    "repo": "home-assistant-libs/aiowebostv",
+    "url": "https://github.com/home-assistant-libs/aiowebostv",
+    "version": "1.1.1",
+    "date": "2026-11-21",
+    "description": "Async library to control LG webOS-based TVs"
+   },
+   {
+    "name": "aioswitcher",
+    "repo": "TomerFi/aioswitcher",
+    "url": "https://github.com/TomerFi/aioswitcher",
+    "version": "6.6.1",
+    "date": "2026-11-21",
+    "description": "Control Switcher smart devices via asyncio"
+   },
+   {
+    "name": "aiogqlc",
+    "repo": "DoctorJohn/aiogqlc",
+    "url": "https://github.com/DoctorJohn/aiogqlc",
+    "version": "6.0.0",
+    "date": "2026-11-21",
+    "description": "GraphQL client with async support, file uploads and subscriptions"
+   },
+   {
+    "name": "granian",
+    "repo": "emmett-framework/granian",
+    "url": "https://github.com/emmett-framework/granian",
+    "version": "2.8.9",
+    "date": "2026-11-20",
+    "description": "HTTP server for Python with a Rust core, supporting ASGI, RSGI and WSGI"
+   },
+   {
+    "name": "winloop",
+    "repo": "Vizonex/Winloop",
+    "url": "https://github.com/Vizonex/Winloop",
+    "version": "0.8.4",
+    "date": "2026-11-20",
+    "description": "Alternative library for uvloop compatibility with Windows"
+   },
+   {
+    "name": "authlib",
+    "repo": "lepture/authlib",
+    "url": "https://github.com/authlib/authlib",
+    "version": "1.9.10",
+    "date": "2026-11-20",
+    "description": "Ultimate Python library for building OAuth and OpenID Connect servers and clients"
+   },
+   {
+    "name": "asynckivy",
+    "repo": "asyncgui/asynckivy",
+    "url": "https://github.com/asyncgui/asynckivy",
+    "version": "0.12.2",
+    "date": "2026-11-20",
+    "description": "Async support library for Kivy framework"
+   },
+   {
+    "name": "pymongo",
+    "repo": "mongodb/mongo-python-driver",
+    "url": "https://github.com/mongodb/mongo-python-driver",
+    "version": "4.20.1",
+    "date": "2026-11-19",
+    "description": "The Official MongoDB Python driver, offering both synchronous and asynchronous APIs"
+   },
+   {
+    "name": "aiomisc",
+    "repo": "aiokitchen/aiomisc",
+    "url": "https://github.com/aiokitchen/aiomisc",
+    "version": "18.0.42",
+    "date": "2026-11-19",
+    "description": "Miscellaneous utils for asyncio"
+   },
+   {
+    "name": "oxyde",
+    "repo": "mr-fatalyst/oxyde",
+    "url": "https://github.com/mr-fatalyst/oxyde",
+    "version": "0.9.0",
+    "date": "2026-11-19",
+    "description": "Async ORM for Python with a Rust core"
+   },
+   {
+    "name": "aiograpi",
+    "repo": "subzeroid/aiograpi",
+    "url": "https://github.com/subzeroid/aiograpi",
+    "version": "2.1.19",
+    "date": "2026-11-19",
+    "description": "Asynchronous client library for Instagram Private API"
+   },
+   {
+    "name": "FastAPI",
+    "repo": "fastapi/fastapi",
+    "url": "https://github.com/fastapi/fastapi",
+    "version": "0.165.0",
+    "date": "2026-11-18",
+    "description": "API framework built on Starlette and Pydantic, driven by type hints"
+   },
+   {
+    "name": "asyncio-nats",
+    "repo": "nats-io/nats.py",
+    "url": "https://github.com/nats-io/nats.py",
+    "version": "2.17.0",
+    "date": "2026-11-17",
+    "description": "Client for the NATS messaging system"
+   },
+   {
+    "name": "aiorwlock",
+    "repo": "aio-libs/aiorwlock",
+    "url": "https://github.com/aio-libs/aiorwlock",
+    "version": "1.6.0",
+    "date": "2026-11-17",
+    "description": "Read write lock for asyncio"
+   },
+   {
+    "name": "aioslsk",
+    "repo": "JurgenR/aioslsk",
+    "url": "https://github.com/JurgenR/aioslsk",
+    "version": "1.7.2",
+    "date": "2026-11-17",
+    "description": "SoulSeek client library using asyncio"
+   },
+   {
+    "name": "async_cron",
+    "repo": "aohan237/async_cron",
+    "url": "https://github.com/aohan237/async_cron",
+    "version": "1.6.3",
+    "date": "2026-11-17",
+    "description": "Crontab scheduler for Python asyncio"
+   },
+   {
+    "name": "aioesphomeapi",
+    "repo": "esphome/aioesphomeapi",
+    "url": "https://github.com/esphome/aioesphomeapi",
+    "version": "46.30.1",
+    "date": "2026-11-16",
+    "description": "Async Python client for ESPHome native API"
+   }
+  ],
+  "added": []
+ },
+ {
   "week": "2026-W47",
   "date": "2026-11-16",
   "releases": [
