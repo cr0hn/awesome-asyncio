@@ -1,5 +1,196 @@
 [
  {
+  "week": "2026-W49",
+  "date": "2026-11-30",
+  "releases": [
+   {
+    "name": "aiounifi",
+    "repo": "Kane610/aiounifi",
+    "url": "https://github.com/Kane610/aiounifi",
+    "version": "103",
+    "date": "2026-11-30",
+    "description": "Library for communicating with Ubiquiti UniFi controllers"
+   },
+   {
+    "name": "aioamazondevices",
+    "repo": "chemelli74/aioamazondevices",
+    "url": "https://github.com/chemelli74/aioamazondevices",
+    "version": "18.0.4",
+    "date": "2026-11-30",
+    "description": "Async library for controlling Amazon smart home devices"
+   },
+   {
+    "name": "aiowebostv",
+    "repo": "home-assistant-libs/aiowebostv",
+    "url": "https://github.com/home-assistant-libs/aiowebostv",
+    "version": "2.0.1",
+    "date": "2026-11-30",
+    "description": "Async library to control LG webOS-based TVs"
+   },
+   {
+    "name": "aiograpi",
+    "repo": "subzeroid/aiograpi",
+    "url": "https://github.com/subzeroid/aiograpi",
+    "version": "2.1.23",
+    "date": "2026-11-29",
+    "description": "Asynchronous client library for Instagram Private API"
+   },
+   {
+    "name": "aioesphomeapi",
+    "repo": "esphome/aioesphomeapi",
+    "url": "https://github.com/esphome/aioesphomeapi",
+    "version": "46.33.0",
+    "date": "2026-11-29",
+    "description": "Async Python client for ESPHome native API"
+   },
+   {
+    "name": "async_upnp_client",
+    "repo": "StevenLooman/async_upnp_client",
+    "url": "https://github.com/StevenLooman/async_upnp_client",
+    "version": "0.49.1",
+    "date": "2026-11-29",
+    "description": "Async client for UPnP (Universal Plug and Play) devices"
+   },
+   {
+    "name": "uvicorn",
+    "repo": "encode/uvicorn",
+    "url": "https://github.com/Kludex/uvicorn",
+    "version": "0.55.0",
+    "date": "2026-11-28",
+    "description": "ASGI server built on uvloop and httptools"
+   },
+   {
+    "name": "aiohomematic",
+    "repo": "SukramJ/aiohomematic",
+    "url": "https://github.com/SukramJ/aiohomematic",
+    "version": "2026.11.11",
+    "date": "2026-11-28",
+    "description": "Interface for asyncio interaction with HomeMatic devices"
+   },
+   {
+    "name": "aio_energy_management",
+    "repo": "kotope/aio_energy_management",
+    "url": "https://github.com/kotope/aio_energy_management",
+    "version": "1.4.0",
+    "date": "2026-11-28",
+    "description": "Home Assistant integration for energy management"
+   },
+   {
+    "name": "AsyncSSH",
+    "repo": "ronf/asyncssh",
+    "url": "https://github.com/ronf/asyncssh",
+    "version": "2.24.2",
+    "date": "2026-11-27",
+    "description": "Provides an asynchronous client and server implementation of the SSHv2 protocol"
+   },
+   {
+    "name": "Crawlee",
+    "repo": "apify/crawlee-python",
+    "url": "https://github.com/apify/crawlee-python",
+    "version": "1.11.4",
+    "date": "2026-11-27",
+    "description": "Web scraping and automation library for crawlers, extracts data with proxy rotation"
+   },
+   {
+    "name": "httpx",
+    "repo": "encode/httpx",
+    "url": "https://github.com/encode/httpx",
+    "version": "0.29.0",
+    "date": "2026-11-26",
+    "description": "asynchronous HTTP client for Python 3 with requests compatible API"
+   },
+   {
+    "name": "aiomisc",
+    "repo": "aiokitchen/aiomisc",
+    "url": "https://github.com/aiokitchen/aiomisc",
+    "version": "18.0.44",
+    "date": "2026-11-26",
+    "description": "Miscellaneous utils for asyncio"
+   },
+   {
+    "name": "aioshelly",
+    "repo": "home-assistant-libs/aioshelly",
+    "url": "https://github.com/home-assistant-libs/aioshelly",
+    "version": "14.6.1",
+    "date": "2026-11-26",
+    "description": "Control Shelly smart home devices via asyncio"
+   },
+   {
+    "name": "autobahn",
+    "repo": "crossbario/autobahn-python",
+    "url": "https://github.com/crossbario/autobahn-python",
+    "version": "26.11.2",
+    "date": "2026-11-25",
+    "description": "WebSocket and WAMP supporting asyncio and Twisted, for clients and servers"
+   },
+   {
+    "name": "pymongo",
+    "repo": "mongodb/mongo-python-driver",
+    "url": "https://github.com/mongodb/mongo-python-driver",
+    "version": "4.20.2",
+    "date": "2026-11-25",
+    "description": "The Official MongoDB Python driver, offering both synchronous and asynchronous APIs"
+   },
+   {
+    "name": "aiortc",
+    "repo": "aiortc/aiortc",
+    "url": "https://github.com/aiortc/aiortc",
+    "version": "1.17.0",
+    "date": "2026-11-25",
+    "description": "WebRTC and ORTC implementation using asyncio for real-time communication"
+   },
+   {
+    "name": "aioice",
+    "repo": "aiortc/aioice",
+    "url": "https://github.com/aiortc/aioice",
+    "version": "0.15.1",
+    "date": "2026-11-25",
+    "description": "Asyncio implementation of Interactive Connectivity Establishment"
+   },
+   {
+    "name": "aioquic",
+    "repo": "aiortc/aioquic",
+    "url": "https://github.com/aiortc/aioquic",
+    "version": "1.9.2",
+    "date": "2026-11-24",
+    "description": "QUIC and HTTP/3 protocol implementation in Python"
+   },
+   {
+    "name": "aioswitcher",
+    "repo": "TomerFi/aioswitcher",
+    "url": "https://github.com/TomerFi/aioswitcher",
+    "version": "6.7.0",
+    "date": "2026-11-24",
+    "description": "Control Switcher smart devices via asyncio"
+   },
+   {
+    "name": "async_rithmic",
+    "repo": "rundef/async_rithmic",
+    "url": "https://github.com/rundef/async_rithmic",
+    "version": "2.0.0",
+    "date": "2026-11-23",
+    "description": "Async client for Rithmic Protocol Buffer API"
+   },
+   {
+    "name": "aiocomfoconnect",
+    "repo": "michaelarnauts/aiocomfoconnect",
+    "url": "https://github.com/michaelarnauts/aiocomfoconnect",
+    "version": "0.4.7",
+    "date": "2026-11-23",
+    "description": "Zehnder ComfoConnect interface for home ventilation systems"
+   },
+   {
+    "name": "aiosendspin",
+    "repo": "Sendspin/aiosendspin",
+    "url": "https://github.com/Sendspin/aiosendspin",
+    "version": "11.0.0",
+    "date": "2026-11-23",
+    "description": "Async library implementing the Sendspin protocol"
+   }
+  ],
+  "added": []
+ },
+ {
   "week": "2026-W48",
   "date": "2026-11-23",
   "releases": [
