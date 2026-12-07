@@ -82,7 +82,7 @@
  "ConlinH/aio-scrapy": {
   "archived": false,
   "last_commit": "2026-07-23T02:08:48Z",
-  "stars": 71,
+  "stars": 72,
   "url": "https://github.com/ConlinH/aio-scrapy",
   "version": "2.1.9",
   "version_date": "2026-02-05T04:04:32.849200Z"
@@ -242,7 +242,7 @@
  "Ichinga-Samuel/aiomql": {
   "archived": false,
   "last_commit": "2026-02-28T21:22:43Z",
-  "stars": 154,
+  "stars": 155,
   "url": "https://github.com/Ichinga-Samuel/aiomql",
   "version": "4.1.2",
   "version_date": "2026-02-28T21:21:00.585901Z"
@@ -257,7 +257,7 @@
  },
  "Jc2k/aiohomekit": {
   "archived": false,
-  "last_commit": "2026-11-30T03:27:38Z",
+  "last_commit": "2026-12-07T03:24:33Z",
   "stars": 73,
   "url": "https://github.com/Jc2k/aiohomekit",
   "version": "4.0.1",
@@ -289,11 +289,11 @@
  },
  "Kane610/aiounifi": {
   "archived": false,
-  "last_commit": "2026-11-30T17:48:57Z",
+  "last_commit": "2026-12-06T19:33:48Z",
   "stars": 90,
   "url": "https://github.com/Kane610/aiounifi",
-  "version": "103",
-  "version_date": "2026-11-30T17:53:49.862732Z"
+  "version": "104",
+  "version_date": "2026-12-06T20:02:05.421666Z"
  },
  "KimiNewt/aiocmd": {
   "archived": false,
@@ -322,7 +322,7 @@
  "MagicStack/asyncpg": {
   "archived": false,
   "last_commit": "2026-10-08T23:19:11Z",
-  "stars": 8123,
+  "stars": 8126,
   "url": "https://github.com/MagicStack/asyncpg",
   "version": "0.32.0",
   "version_date": "2026-10-06T20:32:40.251500Z"
@@ -330,7 +330,7 @@
  "MagicStack/uvloop": {
   "archived": false,
   "last_commit": "2026-11-20T01:08:10Z",
-  "stars": 11954,
+  "stars": 11957,
   "url": "https://github.com/MagicStack/uvloop",
   "version": "0.23.0",
   "version_date": "2026-10-01T03:17:04.400341Z"
@@ -393,7 +393,7 @@
  },
  "NiceAesth/aiosu": {
   "archived": false,
-  "last_commit": "2026-11-17T18:57:25Z",
+  "last_commit": "2026-12-01T17:07:48Z",
   "stars": 25,
   "url": "https://github.com/NiceAesth/aiosu",
   "version": "3.0.1",
@@ -433,7 +433,7 @@
  },
  "ProCern/asyncinotify": {
   "archived": false,
-  "last_commit": "2026-05-28T23:14:18Z",
+  "last_commit": "2026-12-02T23:42:53Z",
   "stars": 47,
   "url": "https://github.com/ProCern/asyncinotify",
   "version": "4.4.4",
@@ -442,7 +442,7 @@
  "Rapptz/discord.py": {
   "archived": false,
   "last_commit": "2026-09-01T09:17:34Z",
-  "stars": 16214,
+  "stars": 16221,
   "url": "https://github.com/Rapptz/discord.py",
   "version": "2.7.1",
   "version_date": "2026-03-03T18:40:46.240241Z"
@@ -458,7 +458,7 @@
  "RobertCraigie/prisma-client-py": {
   "archived": true,
   "last_commit": "2025-03-23T17:43:00Z",
-  "stars": 2088,
+  "stars": 2087,
   "url": "https://github.com/RobertCraigie/prisma-client-py",
   "version": "0.15.0",
   "version_date": "2024-08-16T02:54:03.919000Z"
@@ -473,11 +473,11 @@
  },
  "Sendspin/aiosendspin": {
   "archived": false,
-  "last_commit": "2026-11-30T16:20:48Z",
-  "stars": 57,
+  "last_commit": "2026-12-07T12:03:06Z",
+  "stars": 58,
   "url": "https://github.com/Sendspin/aiosendspin",
-  "version": "11.0.0",
-  "version_date": "2026-11-23T18:20:34Z"
+  "version": "13.0.0",
+  "version_date": "2026-12-07T12:04:46Z"
  },
  "ShichaoMa/async-downloader": {
   "archived": false,
@@ -505,15 +505,15 @@
  },
  "SukramJ/aiohomematic": {
   "archived": false,
-  "last_commit": "2026-11-30T05:35:35Z",
+  "last_commit": "2026-12-07T10:57:21Z",
   "stars": 170,
   "url": "https://github.com/SukramJ/aiohomematic",
-  "version": "2026.11.11",
-  "version_date": "2026-11-28T17:19:52.825391Z"
+  "version": "2026.12.2",
+  "version_date": "2026-12-04T18:40:06.480376Z"
  },
  "Tangerino/aiomqttc": {
   "archived": false,
-  "last_commit": "2025-05-21T11:40:05Z",
+  "last_commit": "2026-12-05T19:39:35Z",
   "stars": 21,
   "url": "https://github.com/Tangerino/aiomqttc",
   "version": "1.0.7",
@@ -522,7 +522,7 @@
  "Textualize/textual": {
   "archived": false,
   "last_commit": "2026-10-09T17:24:09Z",
-  "stars": 37782,
+  "stars": 37908,
   "url": "https://github.com/Textualize/textual",
   "version": "8.2.8",
   "version_date": "2026-06-30T06:51:26.364743Z"
@@ -530,7 +530,7 @@
  "Tinche/aiofiles": {
   "archived": false,
   "last_commit": "2026-10-21T07:16:40Z",
-  "stars": 3271,
+  "stars": 3273,
   "url": "https://github.com/Tinche/aiofiles",
   "version": "25.1.0",
   "version_date": "2025-10-09T20:51:04.358782Z"
@@ -538,22 +538,22 @@
  "Tishka17/aiogram_dialog": {
   "archived": false,
   "last_commit": "2026-11-12T10:47:32Z",
-  "stars": 897,
+  "stars": 898,
   "url": "https://github.com/Tishka17/aiogram_dialog",
   "version": "2.6.0",
   "version_date": "2026-03-22T12:30:24.325367Z"
  },
  "TomerFi/aioswitcher": {
   "archived": false,
-  "last_commit": "2026-11-29T07:27:35Z",
+  "last_commit": "2026-12-06T22:34:53Z",
   "stars": 42,
   "url": "https://github.com/TomerFi/aioswitcher",
-  "version": "6.7.0",
-  "version_date": "2026-11-24T07:10:51.943879Z"
+  "version": "6.8.0",
+  "version_date": "2026-12-06T22:34:51.565381Z"
  },
  "Vizonex/Winloop": {
   "archived": false,
-  "last_commit": "2026-11-30T01:29:39Z",
+  "last_commit": "2026-12-07T01:31:06Z",
   "stars": 237,
   "url": "https://github.com/Vizonex/Winloop",
   "version": "0.8.4",
@@ -601,7 +601,7 @@
  },
  "achimnol/aiotools": {
   "archived": false,
-  "last_commit": "2026-07-21T07:13:46Z",
+  "last_commit": "2026-12-05T09:25:38Z",
   "stars": 168,
   "url": "https://github.com/achimnol/aiotools",
   "version": "2.2.4",
@@ -609,16 +609,16 @@
  },
  "ag2ai/faststream": {
   "archived": false,
-  "last_commit": "2026-11-28T00:43:12Z",
-  "stars": 5398,
+  "last_commit": "2026-12-05T11:27:17Z",
+  "stars": 5403,
   "url": "https://github.com/ag2ai/faststream",
   "version": "0.7.9",
   "version_date": "2026-11-21T11:37:53.908506Z"
  },
  "agronholm/anyio": {
   "archived": false,
-  "last_commit": "2026-11-28T16:47:27Z",
-  "stars": 2578,
+  "last_commit": "2026-12-07T17:30:15Z",
+  "stars": 2581,
   "url": "https://github.com/agronholm/anyio",
   "version": "4.16.0",
   "version_date": "2026-11-01T11:20:07.282381Z"
@@ -673,7 +673,7 @@
  },
  "aio-libs/aiobotocore": {
   "archived": false,
-  "last_commit": "2026-11-27T06:18:19Z",
+  "last_commit": "2026-12-04T07:01:22Z",
   "stars": 1432,
   "url": "https://github.com/aio-libs/aiobotocore",
   "version": "3.10.0",
@@ -681,8 +681,8 @@
  },
  "aio-libs/aiocache": {
   "archived": false,
-  "last_commit": "2026-06-28T20:08:27Z",
-  "stars": 1436,
+  "last_commit": "2026-12-06T18:29:26Z",
+  "stars": 1438,
   "url": "https://github.com/aio-libs/aiocache",
   "version": "0.12.3",
   "version_date": "2024-09-25T13:20:23.823921Z"
@@ -705,7 +705,7 @@
  },
  "aio-libs/aiodns": {
   "archived": false,
-  "last_commit": "2026-11-17T11:08:58Z",
+  "last_commit": "2026-12-06T20:12:33Z",
   "stars": 594,
   "url": "https://github.com/aio-libs/aiodns",
   "version": "4.0.4",
@@ -713,7 +713,7 @@
  },
  "aio-libs/aiodocker": {
   "archived": false,
-  "last_commit": "2026-06-04T08:41:53Z",
+  "last_commit": "2026-12-07T13:27:19Z",
   "stars": 538,
   "url": "https://github.com/aio-libs/aiodocker",
   "version": "0.27.0",
@@ -746,30 +746,30 @@
  "aio-libs/aioftp": {
   "archived": false,
   "last_commit": "2026-10-10T14:39:14Z",
-  "stars": 214,
+  "stars": 215,
   "url": "https://github.com/aio-libs/aioftp",
   "version": "0.28.3",
   "version_date": "2026-09-19T14:39:39.621820Z"
  },
  "aio-libs/aiohappyeyeballs": {
   "archived": false,
-  "last_commit": "2026-11-18T20:28:16Z",
-  "stars": 48,
+  "last_commit": "2026-12-01T06:55:42Z",
+  "stars": 47,
   "url": "https://github.com/aio-libs/aiohappyeyeballs",
   "version": "2.7.1",
   "version_date": "2026-07-01T17:11:55.501366Z"
  },
  "aio-libs/aiohttp": {
   "archived": false,
-  "last_commit": "2026-11-30T12:07:27Z",
-  "stars": 16625,
+  "last_commit": "2026-12-07T12:06:32Z",
+  "stars": 16631,
   "url": "https://github.com/aio-libs/aiohttp",
   "version": "3.14.5",
   "version_date": "2026-10-11T01:05:12.408664Z"
  },
  "aio-libs/aiohttp-admin": {
   "archived": false,
-  "last_commit": "2026-10-26T03:58:17Z",
+  "last_commit": "2026-12-06T19:04:27Z",
   "stars": 219,
   "url": "https://github.com/aio-libs/aiohttp-admin",
   "version": "v0.0.4",
@@ -777,7 +777,7 @@
  },
  "aio-libs/aiohttp-cors": {
   "archived": false,
-  "last_commit": "2026-10-26T09:53:06Z",
+  "last_commit": "2026-12-06T19:13:57Z",
   "stars": 220,
   "url": "https://github.com/aio-libs/aiohttp-cors",
   "version": "0.8.1",
@@ -785,7 +785,7 @@
  },
  "aio-libs/aiohttp-devtools": {
   "archived": false,
-  "last_commit": "2026-11-26T22:44:17Z",
+  "last_commit": "2026-12-06T19:18:47Z",
   "stars": 267,
   "url": "https://github.com/aio-libs/aiohttp-devtools",
   "version": "1.2.0",
@@ -793,7 +793,7 @@
  },
  "aio-libs/aiohttp-jinja2": {
   "archived": false,
-  "last_commit": "2026-11-02T02:34:46Z",
+  "last_commit": "2026-12-06T19:19:45Z",
   "stars": 241,
   "url": "https://github.com/aio-libs/aiohttp-jinja2",
   "version": "1.6",
@@ -809,7 +809,7 @@
  },
  "aio-libs/aiohttp-security": {
   "archived": false,
-  "last_commit": "2026-11-01T11:55:04Z",
+  "last_commit": "2026-12-06T19:31:11Z",
   "stars": 241,
   "url": "https://github.com/aio-libs/aiohttp-security",
   "version": "0.5.0",
@@ -817,7 +817,7 @@
  },
  "aio-libs/aiohttp-session": {
   "archived": false,
-  "last_commit": "2026-11-01T00:05:43Z",
+  "last_commit": "2026-12-06T19:31:26Z",
   "stars": 246,
   "url": "https://github.com/aio-libs/aiohttp-session",
   "version": "2.12.1",
@@ -825,7 +825,7 @@
  },
  "aio-libs/aiohttp-sse": {
   "archived": false,
-  "last_commit": "2026-11-04T19:35:34Z",
+  "last_commit": "2026-12-06T19:32:19Z",
   "stars": 237,
   "url": "https://github.com/aio-libs/aiohttp-sse",
   "version": "3.0",
@@ -833,8 +833,8 @@
  },
  "aio-libs/aiojobs": {
   "archived": false,
-  "last_commit": "2026-11-01T21:44:40Z",
-  "stars": 930,
+  "last_commit": "2026-12-06T19:38:47Z",
+  "stars": 931,
   "url": "https://github.com/aio-libs/aiojobs",
   "version": "1.4.0",
   "version_date": "2025-04-05T00:39:07.771226Z"
@@ -857,7 +857,7 @@
  },
  "aio-libs/aiomcache": {
   "archived": false,
-  "last_commit": "2026-11-26T03:23:57Z",
+  "last_commit": "2026-12-06T19:39:09Z",
   "stars": 159,
   "url": "https://github.com/aio-libs/aiomcache",
   "version": "0.8.2",
@@ -865,16 +865,16 @@
  },
  "aio-libs/aiomonitor": {
   "archived": false,
-  "last_commit": "2026-10-05T23:32:48Z",
-  "stars": 777,
+  "last_commit": "2026-12-06T18:17:18Z",
+  "stars": 778,
   "url": "https://github.com/aio-libs/aiomonitor",
   "version": "0.7.1",
   "version_date": "2024-11-11T21:48:05.103715Z"
  },
  "aio-libs/aiomysql": {
   "archived": false,
-  "last_commit": "2026-10-30T16:06:19Z",
-  "stars": 1899,
+  "last_commit": "2026-12-07T07:45:01Z",
+  "stars": 1898,
   "url": "https://github.com/aio-libs/aiomysql",
   "version": "0.3.2",
   "version_date": "2025-10-22T00:15:21.278950Z"
@@ -913,7 +913,7 @@
  },
  "aio-libs/aiorwlock": {
   "archived": false,
-  "last_commit": "2026-11-27T10:33:08Z",
+  "last_commit": "2026-12-06T19:39:27Z",
   "stars": 177,
   "url": "https://github.com/aio-libs/aiorwlock",
   "version": "1.6.0",
@@ -921,7 +921,7 @@
  },
  "aio-libs/aiosignal": {
   "archived": false,
-  "last_commit": "2026-11-30T10:24:12Z",
+  "last_commit": "2026-12-06T20:12:59Z",
   "stars": 173,
   "url": "https://github.com/aio-libs/aiosignal",
   "version": "1.4.0",
@@ -929,7 +929,7 @@
  },
  "aio-libs/aiosmtpd": {
   "archived": false,
-  "last_commit": "2026-11-01T16:57:50Z",
+  "last_commit": "2026-12-06T19:39:46Z",
   "stars": 375,
   "url": "https://github.com/aio-libs/aiosmtpd",
   "version": "1.4.6",
@@ -961,16 +961,16 @@
  },
  "aio-libs/async-lru": {
   "archived": false,
-  "last_commit": "2026-11-26T15:54:11Z",
-  "stars": 961,
+  "last_commit": "2026-12-07T03:41:57Z",
+  "stars": 963,
   "url": "https://github.com/aio-libs/async-lru",
   "version": "2.4.0",
   "version_date": "2026-10-12T18:12:54.276693Z"
  },
  "aiogram/aiogram": {
   "archived": false,
-  "last_commit": "2026-11-29T23:22:21Z",
-  "stars": 5954,
+  "last_commit": "2026-12-06T23:36:24Z",
+  "stars": 5966,
   "url": "https://github.com/aiogram/aiogram",
   "version": "3.34.0",
   "version_date": "2026-11-22T21:55:26.255508Z"
@@ -993,11 +993,11 @@
  },
  "aiokitchen/aiomisc": {
   "archived": false,
-  "last_commit": "2026-11-26T07:16:36Z",
+  "last_commit": "2026-12-06T18:36:14Z",
   "stars": 429,
   "url": "https://github.com/aiokitchen/aiomisc",
-  "version": "18.0.44",
-  "version_date": "2026-11-26T07:16:57.721305Z"
+  "version": "18.0.49",
+  "version_date": "2026-12-06T18:36:33.218251Z"
  },
  "aiolifx/aiolifx": {
   "archived": true,
@@ -1009,8 +1009,8 @@
  },
  "aiondemand/AIOD-rest-api": {
   "archived": false,
-  "last_commit": "2026-10-29T15:01:52Z",
-  "stars": 36,
+  "last_commit": "2026-12-02T11:13:41Z",
+  "stars": 38,
   "url": "https://github.com/aiondemand/AIOD-rest-api",
   "version": "v2.1.20251113",
   "version_date": "2025-11-13T13:24:00Z"
@@ -1033,19 +1033,19 @@
  },
  "aiortc/aioquic": {
   "archived": false,
-  "last_commit": "2026-11-29T22:55:12Z",
-  "stars": 2020,
+  "last_commit": "2026-12-06T10:57:31Z",
+  "stars": 2021,
   "url": "https://github.com/aiortc/aioquic",
-  "version": "1.9.2",
-  "version_date": "2026-11-24T13:15:59.782115Z"
+  "version": "1.9.3",
+  "version_date": "2026-12-06T11:11:38.749410Z"
  },
  "aiortc/aiortc": {
   "archived": false,
-  "last_commit": "2026-11-25T17:15:14Z",
-  "stars": 5136,
+  "last_commit": "2026-12-07T17:18:32Z",
+  "stars": 5133,
   "url": "https://github.com/aiortc/aiortc",
-  "version": "1.17.0",
-  "version_date": "2026-11-25T17:19:30.555210Z"
+  "version": "1.17.2",
+  "version_date": "2026-12-02T21:38:48.331725Z"
  },
  "aiotinydb/aiotinydb": {
   "archived": false,
@@ -1153,11 +1153,11 @@
  },
  "apify/crawlee-python": {
   "archived": false,
-  "last_commit": "2026-11-30T07:32:21Z",
-  "stars": 9698,
+  "last_commit": "2026-12-07T16:04:00Z",
+  "stars": 9718,
   "url": "https://github.com/apify/crawlee-python",
-  "version": "1.11.4",
-  "version_date": "2026-11-27T10:59:34.351944Z"
+  "version": "1.11.5",
+  "version_date": "2026-12-01T08:04:51.361706Z"
  },
  "aresponses/aresponses": {
   "archived": false,
@@ -1178,7 +1178,7 @@
  "art049/odmantic": {
   "archived": false,
   "last_commit": "2026-01-25T11:23:24Z",
-  "stars": 1174,
+  "stars": 1175,
   "url": "https://github.com/art049/odmantic",
   "version": "1.1.0",
   "version_date": "2026-01-24T18:02:04.459074Z"
@@ -1234,7 +1234,7 @@
  "awslabs/aiops-modules": {
   "archived": false,
   "last_commit": "2026-03-18T14:28:42Z",
-  "stars": 104,
+  "stars": 105,
   "url": "https://github.com/awslabs/aiops-modules",
   "version": "v3.2.6",
   "version_date": "2026-03-16T14:01:03Z"
@@ -1314,7 +1314,7 @@
  "bh-rat/asyncmcp": {
   "archived": false,
   "last_commit": "2026-05-08T20:10:30Z",
-  "stars": 108,
+  "stars": 107,
   "url": "https://github.com/bh-rat/asyncmcp",
   "version": "0.2.1",
   "version_date": "2025-08-21T21:01:30.169444Z"
@@ -1338,7 +1338,7 @@
  "bitly/asyncmongo": {
   "archived": true,
   "last_commit": "2014-05-20T02:24:59Z",
-  "stars": 605,
+  "stars": 604,
   "url": "https://github.com/bitly/asyncmongo",
   "version": "1.3",
   "version_date": "2014-05-20T02:24:18.439755Z"
@@ -1346,7 +1346,7 @@
  "blark/aiodnsbrute": {
   "archived": false,
   "last_commit": "2019-06-04T19:40:42Z",
-  "stars": 682,
+  "stars": 683,
   "url": "https://github.com/blark/aiodnsbrute",
   "version": "0.3.2",
   "version_date": "2019-06-04T19:43:26.231424Z"
@@ -1425,11 +1425,11 @@
  },
  "chemelli74/aioamazondevices": {
   "archived": false,
-  "last_commit": "2026-11-30T16:58:34Z",
+  "last_commit": "2026-12-05T09:44:09Z",
   "stars": 58,
   "url": "https://github.com/chemelli74/aioamazondevices",
-  "version": "18.0.4",
-  "version_date": "2026-11-30T15:08:31.541984Z"
+  "version": "18.0.5",
+  "version_date": "2026-12-04T06:56:21.100320Z"
  },
  "chenjiandongx/async-bili-spider": {
   "archived": false,
@@ -1442,7 +1442,7 @@
  "chenjiandongx/async-proxy-pool": {
   "archived": false,
   "last_commit": "2019-03-14T01:05:57Z",
-  "stars": 365,
+  "stars": 366,
   "url": "https://github.com/chenjiandongx/async-proxy-pool",
   "version": null,
   "version_date": null
@@ -1458,7 +1458,7 @@
  "chrysn/aiocoap": {
   "archived": false,
   "last_commit": "2026-04-24T22:44:37Z",
-  "stars": 294,
+  "stars": 296,
   "url": "https://github.com/chrysn/aiocoap",
   "version": "0.4.17",
   "version_date": "2025-11-05T01:25:36.641228Z"
@@ -1466,7 +1466,7 @@
  "cirospaciari/socketify.py": {
   "archived": false,
   "last_commit": "2026-08-17T20:47:37Z",
-  "stars": 1715,
+  "stars": 1717,
   "url": "https://github.com/cirospaciari/socketify.py",
   "version": "0.0.31",
   "version_date": "2024-10-29T19:15:57.411908Z"
@@ -1529,7 +1529,7 @@
  },
  "commonism/aiopenapi3": {
   "archived": false,
-  "last_commit": "2026-10-27T06:24:33Z",
+  "last_commit": "2026-12-04T12:49:57Z",
   "stars": 22,
   "url": "https://github.com/commonism/aiopenapi3",
   "version": "0.11.0",
@@ -1610,18 +1610,18 @@
  "crossbario/autobahn-python": {
   "archived": false,
   "last_commit": "2026-11-25T19:23:31Z",
-  "stars": 2538,
+  "stars": 2539,
   "url": "https://github.com/crossbario/autobahn-python",
   "version": "26.11.2",
   "version_date": "2026-11-25T20:21:45.538193Z"
  },
  "crossbario/crossbar": {
   "archived": false,
-  "last_commit": "2026-11-29T04:03:25Z",
-  "stars": 2059,
+  "last_commit": "2026-11-30T22:50:52Z",
+  "stars": 2060,
   "url": "https://github.com/crossbario/crossbar",
-  "version": "26.10.1",
-  "version_date": "2026-10-21T14:19:23.922165Z"
+  "version": "26.11.1",
+  "version_date": "2026-11-30T23:43:17.592052Z"
  },
  "crypto-libs/aiotx": {
   "archived": false,
@@ -1666,7 +1666,7 @@
  "dano/aioprocessing": {
   "archived": false,
   "last_commit": "2022-09-16T02:29:57Z",
-  "stars": 657,
+  "stars": 658,
   "url": "https://github.com/dano/aioprocessing",
   "version": "2.0.1",
   "version_date": "2022-09-15T20:33:26.765370Z"
@@ -1745,8 +1745,8 @@
  },
  "developmentseed/async-geotiff": {
   "archived": false,
-  "last_commit": "2026-11-23T15:29:41Z",
-  "stars": 60,
+  "last_commit": "2026-12-07T15:11:40Z",
+  "stars": 61,
   "url": "https://github.com/developmentseed/async-geotiff",
   "version": "0.5.1",
   "version_date": "2026-05-18T18:13:54.711099Z"
@@ -1770,18 +1770,18 @@
  "django/asgiref": {
   "archived": false,
   "last_commit": "2026-10-23T08:07:52Z",
-  "stars": 1638,
+  "stars": 1639,
   "url": "https://github.com/django/asgiref",
   "version": "3.13.0",
   "version_date": "2026-10-23T08:13:14.715081Z"
  },
  "django/django": {
   "archived": false,
-  "last_commit": "2026-11-30T00:11:59Z",
-  "stars": 91839,
+  "last_commit": "2026-12-07T16:58:40Z",
+  "stars": 91330,
   "url": "https://github.com/django/django",
-  "version": "6.1.3",
-  "version_date": "2026-11-03T15:21:26.142342Z"
+  "version": "6.1.4",
+  "version_date": "2026-12-02T12:54:18.173509Z"
  },
  "dpnspn/aiomax": {
   "archived": true,
@@ -1849,16 +1849,16 @@
  },
  "emmett-framework/granian": {
   "archived": false,
-  "last_commit": "2026-11-20T13:28:21Z",
-  "stars": 5804,
+  "last_commit": "2026-12-03T17:31:21Z",
+  "stars": 5826,
   "url": "https://github.com/emmett-framework/granian",
-  "version": "2.8.9",
-  "version_date": "2026-11-20T15:33:11.877603Z"
+  "version": "2.8.10",
+  "version_date": "2026-12-03T19:44:57.366510Z"
  },
  "empicano/aiomqtt": {
   "archived": false,
   "last_commit": "2026-04-23T22:27:14Z",
-  "stars": 582,
+  "stars": 583,
   "url": "https://github.com/empicano/aiomqtt",
   "version": "2.5.1",
   "version_date": "2026-03-05T18:28:56.421775Z"
@@ -1866,7 +1866,7 @@
  "encode/databases": {
   "archived": true,
   "last_commit": "2024-03-01T17:30:12Z",
-  "stars": 3982,
+  "stars": 3981,
   "url": "https://github.com/encode/databases",
   "version": "0.9.0",
   "version_date": "2024-03-01T17:39:28.378796Z"
@@ -1874,34 +1874,34 @@
  "encode/httpx": {
   "archived": false,
   "last_commit": "2026-11-26T15:49:11Z",
-  "stars": 15896,
+  "stars": 16041,
   "url": "https://github.com/encode/httpx",
   "version": "0.29.0",
   "version_date": "2026-11-26T15:58:37.028107Z"
  },
  "encode/starlette": {
   "archived": false,
-  "last_commit": "2026-11-30T10:17:03Z",
-  "stars": 12800,
+  "last_commit": "2026-12-02T13:19:21Z",
+  "stars": 12890,
   "url": "https://github.com/Kludex/starlette",
   "version": "1.10.0",
   "version_date": "2026-10-24T15:04:12.342990Z"
  },
  "encode/uvicorn": {
   "archived": false,
-  "last_commit": "2026-11-30T10:16:51Z",
-  "stars": 11180,
+  "last_commit": "2026-12-07T13:14:41Z",
+  "stars": 11270,
   "url": "https://github.com/Kludex/uvicorn",
-  "version": "0.55.0",
-  "version_date": "2026-11-28T13:03:51.048092Z"
+  "version": "0.56.0",
+  "version_date": "2026-12-07T13:56:52.882884Z"
  },
  "esphome/aioesphomeapi": {
   "archived": false,
-  "last_commit": "2026-11-29T15:46:25Z",
+  "last_commit": "2026-12-07T11:58:58Z",
   "stars": 203,
   "url": "https://github.com/esphome/aioesphomeapi",
-  "version": "46.33.0",
-  "version_date": "2026-11-29T16:19:01.197696Z"
+  "version": "46.34.0",
+  "version_date": "2026-12-07T12:14:17.045211Z"
  },
  "etianen/aiohttp-wsgi": {
   "archived": false,
@@ -1921,19 +1921,19 @@
  },
  "fastapi/asyncer": {
   "archived": false,
-  "last_commit": "2026-11-26T09:40:36Z",
-  "stars": 2510,
+  "last_commit": "2026-12-05T11:27:36Z",
+  "stars": 2513,
   "url": "https://github.com/fastapi/asyncer",
   "version": "0.0.20",
   "version_date": "2026-11-13T16:59:18.283054Z"
  },
  "fastapi/fastapi": {
   "archived": false,
-  "last_commit": "2026-11-18T19:13:45Z",
-  "stars": 105113,
+  "last_commit": "2026-12-05T12:23:57Z",
+  "stars": 105328,
   "url": "https://github.com/fastapi/fastapi",
-  "version": "0.165.0",
-  "version_date": "2026-11-18T19:15:37.076981Z"
+  "version": "0.165.2",
+  "version_date": "2026-12-05T12:53:15.935047Z"
  },
  "fate0/aiochrome": {
   "archived": false,
@@ -2073,11 +2073,11 @@
  },
  "gmr/aiorabbit": {
   "archived": false,
-  "last_commit": "2026-08-31T14:49:25Z",
+  "last_commit": "2026-12-05T00:03:34Z",
   "stars": 23,
   "url": "https://github.com/gmr/aiorabbit",
-  "version": "1.0.3",
-  "version_date": "2026-08-31T14:50:46.074769Z"
+  "version": "1.1.0",
+  "version_date": "2026-12-05T00:04:14.763372Z"
  },
  "graphql-python/aiohttp-graphql": {
   "archived": false,
@@ -2106,7 +2106,7 @@
  "hackergadgets/aiov2_ctl": {
   "archived": false,
   "last_commit": "2026-03-03T20:08:12Z",
-  "stars": 138,
+  "stars": 142,
   "url": "https://github.com/hackergadgets/aiov2_ctl",
   "version": null,
   "version_date": null
@@ -2162,7 +2162,7 @@
  "hh-h/aiohttp-swagger3": {
   "archived": false,
   "last_commit": "2025-02-11T10:48:58Z",
-  "stars": 62,
+  "stars": 61,
   "url": "https://github.com/hh-h/aiohttp-swagger3",
   "version": "0.10.0",
   "version_date": "2025-02-11T10:51:26.974952Z"
@@ -2185,23 +2185,23 @@
  },
  "home-assistant-libs/aiohue": {
   "archived": false,
-  "last_commit": "2026-11-30T17:57:09Z",
+  "last_commit": "2026-12-02T23:31:31Z",
   "stars": 76,
   "url": "https://github.com/home-assistant-libs/aiohue",
-  "version": "4.9.2",
-  "version_date": "2026-11-16T15:11:16.556646Z"
+  "version": "4.9.3",
+  "version_date": "2026-12-02T23:38:54.758035Z"
  },
  "home-assistant-libs/aioshelly": {
   "archived": false,
-  "last_commit": "2026-11-29T08:28:50Z",
+  "last_commit": "2026-12-07T07:40:41Z",
   "stars": 84,
   "url": "https://github.com/home-assistant-libs/aioshelly",
-  "version": "14.6.1",
-  "version_date": "2026-11-26T16:56:38.492776Z"
+  "version": "14.8.0",
+  "version_date": "2026-12-06T22:23:03.220651Z"
  },
  "home-assistant-libs/aiowebostv": {
   "archived": false,
-  "last_commit": "2026-11-30T16:13:51Z",
+  "last_commit": "2026-12-07T08:59:56Z",
   "stars": 60,
   "url": "https://github.com/home-assistant-libs/aiowebostv",
   "version": "2.0.1",
@@ -2265,16 +2265,16 @@
  },
  "igorcoding/asynctnt": {
   "archived": false,
-  "last_commit": "2024-12-01T12:34:30Z",
+  "last_commit": "2026-12-04T07:12:48Z",
   "stars": 83,
   "url": "https://github.com/igorcoding/asynctnt",
-  "version": "2.4.0",
-  "version_date": "2024-12-01T13:56:36.720556Z"
+  "version": "2.5.0",
+  "version_date": "2026-12-04T07:55:43.941016Z"
  },
  "ihandmine/aioscpy": {
   "archived": false,
   "last_commit": "2025-04-18T08:28:01Z",
-  "stars": 114,
+  "stars": 115,
   "url": "https://github.com/ihandmine/aioscpy",
   "version": "0.3.13",
   "version_date": "2025-04-18T08:27:59.388582Z"
@@ -2305,11 +2305,11 @@
  },
  "insolor/async-tkinter-loop": {
   "archived": false,
-  "last_commit": "2026-11-11T18:00:04Z",
+  "last_commit": "2026-12-04T12:56:42Z",
   "stars": 93,
   "url": "https://github.com/insolor/async-tkinter-loop",
-  "version": "0.10.4",
-  "version_date": "2026-06-17T07:02:39.636771Z"
+  "version": "0.10.5",
+  "version_date": "2026-12-04T12:59:39.911075Z"
  },
  "inyutin/aiohttp_retry": {
   "archived": false,
@@ -2410,7 +2410,7 @@
  "karajan1001/aiooss2": {
   "archived": false,
   "last_commit": "2024-05-06T05:26:04Z",
-  "stars": 21,
+  "stars": 22,
   "url": "https://github.com/karajan1001/aiooss2",
   "version": "0.2.11",
   "version_date": "2024-04-14T02:17:15.693224Z"
@@ -2458,7 +2458,7 @@
  "kotope/aio_energy_management": {
   "archived": false,
   "last_commit": "2026-11-28T06:57:26Z",
-  "stars": 77,
+  "stars": 78,
   "url": "https://github.com/kotope/aio_energy_management",
   "version": "1.4.0",
   "version_date": "2026-11-28T07:59:55Z"
@@ -2498,7 +2498,7 @@
  "kyuupichan/aiorpcX": {
   "archived": false,
   "last_commit": "2026-02-19T13:40:39Z",
-  "stars": 30,
+  "stars": 29,
   "url": "https://github.com/kyuupichan/aiorpcX",
   "version": "0.25.0",
   "version_date": "2025-05-08T00:57:02.090931Z"
@@ -2529,11 +2529,11 @@
  },
  "lepture/authlib": {
   "archived": false,
-  "last_commit": "2026-11-20T09:54:29Z",
-  "stars": 5465,
+  "last_commit": "2026-12-07T17:06:01Z",
+  "stars": 5473,
   "url": "https://github.com/authlib/authlib",
-  "version": "1.9.10",
-  "version_date": "2026-11-20T09:31:59.097974Z"
+  "version": "1.9.11",
+  "version_date": "2026-12-02T15:18:09.582408Z"
  },
  "leriomaggio/async-ipython-magic": {
   "archived": false,
@@ -2561,8 +2561,8 @@
  },
  "litestar-org/litestar": {
   "archived": false,
-  "last_commit": "2026-11-30T16:09:54Z",
-  "stars": 8573,
+  "last_commit": "2026-12-07T17:08:16Z",
+  "stars": 8584,
   "url": "https://github.com/litestar-org/litestar",
   "version": "2.25.0",
   "version_date": "2026-10-18T19:13:42.048810Z"
@@ -2593,16 +2593,16 @@
  },
  "long2ice/asynch": {
   "archived": false,
-  "last_commit": "2026-11-28T14:49:27Z",
+  "last_commit": "2026-12-04T01:16:42Z",
   "stars": 242,
   "url": "https://github.com/long2ice/asynch",
-  "version": "0.4.0",
-  "version_date": "2026-08-14T16:13:46.201181Z"
+  "version": "0.4.1",
+  "version_date": "2026-12-04T01:52:33.057594Z"
  },
  "long2ice/asyncmy": {
   "archived": false,
   "last_commit": "2026-11-25T02:38:14Z",
-  "stars": 400,
+  "stars": 401,
   "url": "https://github.com/long2ice/asyncmy",
   "version": "0.2.18",
   "version_date": "2026-11-07T00:38:18.316678Z"
@@ -2618,7 +2618,7 @@
  "lumina37/aiotieba": {
   "archived": false,
   "last_commit": "2026-11-21T07:47:49Z",
-  "stars": 734,
+  "stars": 738,
   "url": "https://github.com/lumina37/aiotieba",
   "version": "4.9.0",
   "version_date": "2026-11-21T07:53:48.750022Z"
@@ -2634,7 +2634,7 @@
  "mahenzon/aioalice": {
   "archived": false,
   "last_commit": "2023-02-23T17:00:10Z",
-  "stars": 92,
+  "stars": 93,
   "url": "https://github.com/mahenzon/aioalice",
   "version": "1.5.1",
   "version_date": "2022-04-18T11:45:00.154447Z"
@@ -2673,7 +2673,7 @@
  },
  "maxfischer2781/asyncstdlib": {
   "archived": false,
-  "last_commit": "2026-11-23T09:26:46Z",
+  "last_commit": "2026-12-02T17:32:32Z",
   "stars": 382,
   "url": "https://github.com/maxfischer2781/asyncstdlib",
   "version": "3.14.0",
@@ -2682,7 +2682,7 @@
  "maximdanilchenko/aiochclient": {
   "archived": false,
   "last_commit": "2026-06-08T19:17:51Z",
-  "stars": 255,
+  "stars": 256,
   "url": "https://github.com/maximdanilchenko/aiochclient",
   "version": "2.7.0",
   "version_date": "2026-06-04T13:22:11.326614Z"
@@ -2730,7 +2730,7 @@
  "michaelarnauts/aiocomfoconnect": {
   "archived": false,
   "last_commit": "2026-11-23T19:13:28Z",
-  "stars": 111,
+  "stars": 112,
   "url": "https://github.com/michaelarnauts/aiocomfoconnect",
   "version": "0.4.7",
   "version_date": "2026-11-23T19:14:42.441142Z"
@@ -2785,11 +2785,11 @@
  },
  "miguelgrinberg/python-socketio": {
   "archived": false,
-  "last_commit": "2026-11-03T12:11:07Z",
-  "stars": 4371,
+  "last_commit": "2026-12-02T20:17:52Z",
+  "stars": 4370,
   "url": "https://github.com/miguelgrinberg/python-socketio",
-  "version": "5.18.1",
-  "version_date": "2026-11-03T12:19:20.723623Z"
+  "version": "5.19.0",
+  "version_date": "2026-12-02T20:31:42.220707Z"
  },
  "mikegc-aws/async-agentic-tools": {
   "archived": false,
@@ -2825,7 +2825,7 @@
  },
  "mirumee/ariadne": {
   "archived": false,
-  "last_commit": "2026-10-07T10:42:50Z",
+  "last_commit": "2026-12-07T13:37:36Z",
   "stars": 2350,
   "url": "https://github.com/mirumee/ariadne",
   "version": "1.1.1",
@@ -2841,23 +2841,23 @@
  },
  "mjpieters/aiolimiter": {
   "archived": false,
-  "last_commit": "2026-11-30T02:20:23Z",
-  "stars": 790,
+  "last_commit": "2026-12-04T17:05:34Z",
+  "stars": 789,
   "url": "https://github.com/mjpieters/aiolimiter",
   "version": "1.3.0",
   "version_date": "2026-09-07T14:40:27.876736Z"
  },
  "mongodb/mongo-python-driver": {
   "archived": false,
-  "last_commit": "2026-11-30T17:02:25Z",
-  "stars": 4363,
+  "last_commit": "2026-12-02T22:56:37Z",
+  "stars": 4362,
   "url": "https://github.com/mongodb/mongo-python-driver",
   "version": "4.20.2",
   "version_date": "2026-11-25T17:49:00.240656Z"
  },
  "mongodb/motor": {
   "archived": false,
-  "last_commit": "2026-11-30T17:00:40Z",
+  "last_commit": "2026-12-01T16:12:20Z",
   "stars": 2523,
   "url": "https://github.com/mongodb/motor",
   "version": "3.7.1",
@@ -2913,11 +2913,11 @@
  },
  "mosquito/aiormq": {
   "archived": false,
-  "last_commit": "2026-11-02T07:56:23Z",
+  "last_commit": "2026-11-30T18:57:41Z",
   "stars": 320,
   "url": "https://github.com/mosquito/aiormq",
-  "version": "7.2.5",
-  "version_date": "2026-11-01T12:01:44.908341Z"
+  "version": "7.2.6",
+  "version_date": "2026-11-30T18:58:42.085979Z"
  },
  "mosquito/async-class": {
   "archived": false,
@@ -2937,8 +2937,8 @@
  },
  "mr-fatalyst/oxyde": {
   "archived": false,
-  "last_commit": "2026-11-28T13:19:53Z",
-  "stars": 782,
+  "last_commit": "2026-12-05T09:52:58Z",
+  "stars": 784,
   "url": "https://github.com/mr-fatalyst/oxyde",
   "version": "0.9.0",
   "version_date": "2026-11-19T21:03:06.272456Z"
@@ -2946,7 +2946,7 @@
  "ms264556/aioruckus": {
   "archived": false,
   "last_commit": "2026-09-14T23:59:56Z",
-  "stars": 22,
+  "stars": 23,
   "url": "https://github.com/ms264556/aioruckus",
   "version": "0.49",
   "version_date": "2026-09-15T00:08:51.423455Z"
@@ -2977,8 +2977,8 @@
  },
  "nats-io/nats.py": {
   "archived": false,
-  "last_commit": "2026-11-30T17:17:29Z",
-  "stars": 1271,
+  "last_commit": "2026-12-02T03:10:42Z",
+  "stars": 1273,
   "url": "https://github.com/nats-io/nats.py",
   "version": "2.17.0",
   "version_date": "2026-11-17T14:09:21.970186Z"
@@ -3034,26 +3034,26 @@
  "nonebot/aiocqhttp": {
   "archived": false,
   "last_commit": "2023-06-11T05:18:02Z",
-  "stars": 300,
+  "stars": 301,
   "url": "https://github.com/nonebot/aiocqhttp",
   "version": "1.4.4",
   "version_date": "2023-06-11T05:20:08.649411Z"
  },
  "nonebot/nonebot2": {
   "archived": false,
-  "last_commit": "2026-11-30T10:03:56Z",
-  "stars": 7785,
+  "last_commit": "2026-12-05T08:44:40Z",
+  "stars": 7790,
   "url": "https://github.com/nonebot/nonebot2",
   "version": "2.5.0",
   "version_date": "2026-04-01T03:33:47.728858Z"
  },
  "notypecheck/aioinject": {
   "archived": false,
-  "last_commit": "2026-07-23T08:18:25Z",
+  "last_commit": "2026-12-05T09:27:14Z",
   "stars": 60,
   "url": "https://github.com/notypecheck/aioinject",
-  "version": "1.11.0",
-  "version_date": "2026-06-02T01:22:30.495884Z"
+  "version": "1.12.0.post0",
+  "version_date": "2026-12-05T09:34:16.475192Z"
  },
  "nxtlo/aiobungie": {
   "archived": false,
@@ -3081,16 +3081,16 @@
  },
  "omarryhan/aiogoogle": {
   "archived": false,
-  "last_commit": "2026-11-13T11:45:04Z",
+  "last_commit": "2026-12-02T20:59:06Z",
   "stars": 225,
   "url": "https://github.com/omarryhan/aiogoogle",
-  "version": "5.21.0",
-  "version_date": "2026-11-13T11:47:38.998199Z"
+  "version": "5.22.0",
+  "version_date": "2026-12-02T20:47:02.443029Z"
  },
  "omnilib/aioitertools": {
   "archived": false,
   "last_commit": "2025-11-06T22:14:49Z",
-  "stars": 279,
+  "stars": 280,
   "url": "https://github.com/omnilib/aioitertools",
   "version": "0.13.0",
   "version_date": "2025-11-06T22:17:07.609623Z"
@@ -3113,16 +3113,16 @@
  },
  "open-telemetry/opentelemetry-python": {
   "archived": false,
-  "last_commit": "2026-11-25T18:14:51Z",
-  "stars": 2729,
+  "last_commit": "2026-12-05T22:45:59Z",
+  "stars": 2737,
   "url": "https://github.com/open-telemetry/opentelemetry-python",
-  "version": "1.45.2",
-  "version_date": "2026-10-29T17:29:37.888137Z"
+  "version": "1.46.1",
+  "version_date": "2026-12-04T21:26:03.530314Z"
  },
  "ormar-orm/ormar": {
   "archived": false,
-  "last_commit": "2026-11-30T17:01:47Z",
-  "stars": 1795,
+  "last_commit": "2026-12-07T17:43:22Z",
+  "stars": 1796,
   "url": "https://github.com/ormar-orm/ormar",
   "version": "0.30.0",
   "version_date": "2026-11-16T10:22:32.959145Z"
@@ -3145,7 +3145,7 @@
  },
  "patman15/aiobmsble": {
   "archived": false,
-  "last_commit": "2026-11-29T16:32:21Z",
+  "last_commit": "2026-12-04T19:18:18Z",
   "stars": 34,
   "url": "https://github.com/patman15/aiobmsble",
   "version": "0.33.0",
@@ -3225,16 +3225,16 @@
  },
  "piccolo-orm/piccolo": {
   "archived": false,
-  "last_commit": "2026-10-30T09:11:02Z",
+  "last_commit": "2026-12-03T14:12:58Z",
   "stars": 1955,
   "url": "https://github.com/piccolo-orm/piccolo",
-  "version": "1.39.0",
-  "version_date": "2026-10-28T17:42:17.655707Z"
+  "version": "1.40.0",
+  "version_date": "2026-12-03T14:01:43.233627Z"
  },
  "playpauseandstop/aiohttp-middlewares": {
   "archived": false,
   "last_commit": "2026-10-25T13:28:41Z",
-  "stars": 53,
+  "stars": 54,
   "url": "https://github.com/playpauseandstop/aiohttp-middlewares",
   "version": "3.0.0",
   "version_date": "2026-09-16T13:12:34.700339Z"
@@ -3250,7 +3250,7 @@
  "pnuckowski/aioresponses": {
   "archived": false,
   "last_commit": "2026-04-13T22:24:08Z",
-  "stars": 556,
+  "stars": 557,
   "url": "https://github.com/pnuckowski/aioresponses",
   "version": "0.7.9",
   "version_date": "2026-06-23T21:23:23.828158Z"
@@ -3298,7 +3298,7 @@
  "pyrogram/pyrogram": {
   "archived": true,
   "last_commit": "2024-12-23T20:20:42Z",
-  "stars": 4616,
+  "stars": 4614,
   "url": "https://github.com/pyrogram/pyrogram",
   "version": "2.0.106",
   "version_date": "2023-04-30T18:24:45.506571Z"
@@ -3313,7 +3313,7 @@
  },
  "pytest-dev/pytest-asyncio": {
   "archived": false,
-  "last_commit": "2026-11-26T00:26:02Z",
+  "last_commit": "2026-12-03T06:07:14Z",
   "stars": 1673,
   "url": "https://github.com/pytest-dev/pytest-asyncio",
   "version": "1.5.0",
@@ -3345,8 +3345,8 @@
  },
  "python-telegram-bot/python-telegram-bot": {
   "archived": false,
-  "last_commit": "2026-11-27T16:49:15Z",
-  "stars": 29627,
+  "last_commit": "2026-12-06T02:30:50Z",
+  "stars": 29632,
   "url": "https://github.com/python-telegram-bot/python-telegram-bot",
   "version": "22.8",
   "version_date": "2026-06-12T08:10:29.100805Z"
@@ -3361,8 +3361,8 @@
  },
  "python-trio/trio": {
   "archived": false,
-  "last_commit": "2026-11-24T00:03:07Z",
-  "stars": 7369,
+  "last_commit": "2026-12-01T22:51:22Z",
+  "stars": 7368,
   "url": "https://github.com/python-trio/trio",
   "version": "0.35.0",
   "version_date": "2026-10-31T23:36:55.506088Z"
@@ -3377,8 +3377,8 @@
  },
  "python-websockets/websockets": {
   "archived": false,
-  "last_commit": "2026-11-14T16:02:22Z",
-  "stars": 5746,
+  "last_commit": "2026-12-06T21:24:28Z",
+  "stars": 5750,
   "url": "https://github.com/python-websockets/websockets",
   "version": "17.4",
   "version_date": "2026-10-30T15:10:35.873603Z"
@@ -3441,8 +3441,8 @@
  },
  "redis/redis-py": {
   "archived": false,
-  "last_commit": "2026-11-30T15:55:11Z",
-  "stars": 13668,
+  "last_commit": "2026-12-07T16:54:07Z",
+  "stars": 13673,
   "url": "https://github.com/redis/redis-py",
   "version": "8.2.0",
   "version_date": "2026-11-23T08:31:56.692180Z"
@@ -3481,8 +3481,8 @@
  },
  "ronf/asyncssh": {
   "archived": false,
-  "last_commit": "2026-11-29T09:19:00Z",
-  "stars": 1770,
+  "last_commit": "2026-12-06T07:30:10Z",
+  "stars": 1772,
   "url": "https://github.com/ronf/asyncssh",
   "version": "2.24.2",
   "version_date": "2026-11-27T23:17:52.773086Z"
@@ -3498,7 +3498,7 @@
  "rundef/async_rithmic": {
   "archived": false,
   "last_commit": "2026-11-23T18:43:21Z",
-  "stars": 137,
+  "stars": 136,
   "url": "https://github.com/rundef/async_rithmic",
   "version": "2.0.0",
   "version_date": "2026-11-23T18:48:26.858082Z"
@@ -3561,8 +3561,8 @@
  },
  "samuelcolvin/watchfiles": {
   "archived": false,
-  "last_commit": "2026-11-22T15:06:41Z",
-  "stars": 2568,
+  "last_commit": "2026-12-02T09:23:54Z",
+  "stars": 2570,
   "url": "https://github.com/samuelcolvin/watchfiles",
   "version": "1.3.0",
   "version_date": "2026-09-21T09:08:55.664410Z"
@@ -3674,7 +3674,7 @@
  "smagafurov/fastapi-jsonrpc": {
   "archived": false,
   "last_commit": "2026-10-27T07:59:20Z",
-  "stars": 422,
+  "stars": 423,
   "url": "https://github.com/smagafurov/fastapi-jsonrpc",
   "version": "4.1.0",
   "version_date": "2026-10-27T08:16:15.975055Z"
@@ -3689,8 +3689,8 @@
  },
  "somespecialone/aiosteampy": {
   "archived": false,
-  "last_commit": "2026-10-12T20:19:37Z",
-  "stars": 110,
+  "last_commit": "2026-12-06T11:14:13Z",
+  "stars": 113,
   "url": "https://github.com/somespecialone/aiosteampy",
   "version": "0.7.21",
   "version_date": "2026-03-12T14:01:23.594327Z"
@@ -3721,19 +3721,19 @@
  },
  "strawberry-graphql/strawberry": {
   "archived": false,
-  "last_commit": "2026-11-23T17:27:19Z",
-  "stars": 4733,
+  "last_commit": "2026-12-07T17:46:19Z",
+  "stars": 4731,
   "url": "https://github.com/strawberry-graphql/strawberry",
-  "version": "0.341.3",
-  "version_date": "2026-11-23T17:27:18.589971Z"
+  "version": "0.345.3",
+  "version_date": "2026-12-07T17:46:17.813621Z"
  },
  "subzeroid/aiograpi": {
   "archived": false,
-  "last_commit": "2026-11-29T09:07:43Z",
-  "stars": 495,
+  "last_commit": "2026-12-04T22:27:28Z",
+  "stars": 499,
   "url": "https://github.com/subzeroid/aiograpi",
-  "version": "2.1.23",
-  "version_date": "2026-11-29T09:31:44.269968Z"
+  "version": "2.1.25",
+  "version_date": "2026-12-04T22:34:03.162745Z"
  },
  "synodriver/aioaria2": {
   "archived": false,
@@ -3770,7 +3770,7 @@
  "taskiq-python/taskiq": {
   "archived": false,
   "last_commit": "2026-11-24T19:09:18Z",
-  "stars": 2386,
+  "stars": 2392,
   "url": "https://github.com/taskiq-python/taskiq",
   "version": "0.13.0",
   "version_date": "2026-09-26T14:45:16.997830Z"
@@ -3778,7 +3778,7 @@
  "tastyware/streaq": {
   "archived": false,
   "last_commit": "2026-11-05T19:47:35Z",
-  "stars": 190,
+  "stars": 192,
   "url": "https://github.com/tastyware/streaq",
   "version": "8.0.0",
   "version_date": "2026-11-05T19:46:00.463967Z"
@@ -3818,31 +3818,31 @@
  "tobymao/saq": {
   "archived": false,
   "last_commit": "2026-11-20T07:32:13Z",
-  "stars": 903,
+  "stars": 905,
   "url": "https://github.com/tobymao/saq",
   "version": "0.26.5",
   "version_date": "2026-10-29T03:38:20.069489Z"
  },
  "tomplus/kubernetes_asyncio": {
   "archived": false,
-  "last_commit": "2026-10-30T16:06:02Z",
+  "last_commit": "2026-12-06T16:58:13Z",
   "stars": 440,
   "url": "https://github.com/tomplus/kubernetes_asyncio",
-  "version": "36.1.0",
-  "version_date": "2026-06-04T19:42:45.669917Z"
+  "version": "37.3.0",
+  "version_date": "2026-12-06T17:01:40.061367Z"
  },
  "tornadoweb/tornado": {
   "archived": false,
-  "last_commit": "2026-11-30T17:16:57Z",
-  "stars": 22181,
+  "last_commit": "2026-12-07T02:36:39Z",
+  "stars": 22180,
   "url": "https://github.com/tornadoweb/tornado",
-  "version": "6.6.1",
-  "version_date": "2026-11-09T21:09:22.710221Z"
+  "version": "6.6.2",
+  "version_date": "2026-12-02T19:31:21.471251Z"
  },
  "tortoise/tortoise-orm": {
   "archived": false,
-  "last_commit": "2026-11-30T16:22:55Z",
-  "stars": 5644,
+  "last_commit": "2026-12-07T14:40:17Z",
+  "stars": 5647,
   "url": "https://github.com/tortoise/tortoise-orm",
   "version": "1.1.9",
   "version_date": "2026-10-14T05:49:04.459294Z"
@@ -3890,7 +3890,7 @@
  "vitalik/django-ninja": {
   "archived": false,
   "last_commit": "2026-11-17T12:31:12Z",
-  "stars": 9259,
+  "stars": 9262,
   "url": "https://github.com/vitalik/django-ninja",
   "version": "1.8.0",
   "version_date": "2026-11-08T10:52:03.703350Z"
@@ -3898,7 +3898,7 @@
  "vmagamedov/grpclib": {
   "archived": false,
   "last_commit": "2025-12-14T22:21:58Z",
-  "stars": 987,
+  "stars": 986,
   "url": "https://github.com/vmagamedov/grpclib",
   "version": "0.4.9",
   "version_date": "2025-12-14T22:23:14.349408Z"
@@ -3938,7 +3938,7 @@
  "vxgmichel/aiostream": {
   "archived": false,
   "last_commit": "2026-11-26T18:59:40Z",
-  "stars": 920,
+  "stars": 921,
   "url": "https://github.com/vxgmichel/aiostream",
   "version": "0.8.2",
   "version_date": "2026-11-15T17:30:31.368569Z"
@@ -3946,14 +3946,14 @@
  "waahah/async-spider": {
   "archived": false,
   "last_commit": "2023-07-23T12:19:33Z",
-  "stars": 62,
+  "stars": 63,
   "url": "https://github.com/waahah/async-spider",
   "version": null,
   "version_date": null
  },
  "wemake-services/asyncio-redis-rate-limit": {
   "archived": false,
-  "last_commit": "2026-11-27T09:27:57Z",
+  "last_commit": "2026-12-01T10:16:54Z",
   "stars": 53,
   "url": "https://github.com/wemake-services/asyncio-redis-rate-limit",
   "version": "1.1.0",
@@ -3977,7 +3977,7 @@
  },
  "x42005e1f/aiologic": {
   "archived": false,
-  "last_commit": "2026-11-25T16:35:06Z",
+  "last_commit": "2026-12-05T01:49:57Z",
   "stars": 93,
   "url": "https://github.com/x42005e1f/aiologic",
   "version": "0.17.1",
@@ -3994,7 +3994,7 @@
  "zeromq/pyzmq": {
   "archived": false,
   "last_commit": "2026-11-03T23:57:05Z",
-  "stars": 4187,
+  "stars": 4188,
   "url": "https://github.com/zeromq/pyzmq",
   "version": "27.3.0",
   "version_date": "2026-11-04T00:31:33.068613Z"
@@ -4009,8 +4009,8 @@
  },
  "zhulik/aiotractive": {
   "archived": false,
-  "last_commit": "2026-11-28T10:15:24Z",
-  "stars": 38,
+  "last_commit": "2026-12-05T23:39:38Z",
+  "stars": 39,
   "url": "https://github.com/zhulik/aiotractive",
   "version": "2.1.1",
   "version_date": "2026-11-22T10:05:49.123639Z"
